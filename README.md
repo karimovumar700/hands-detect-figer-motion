@@ -3,6 +3,8 @@
 Browser demo: a wireframe figure hovers above your hand and is controlled with gestures.
 Runs fully locally — MediaPipe Hand Landmarker + Three.js, no backend.
 
+**Live demo:** https://karimovumar700.github.io/hands-detect-figer-motion-1/ — open it, allow the camera, show your hand. Add `?demo` to the URL to try it without a camera.
+
 ## Run
 
 ```bash
